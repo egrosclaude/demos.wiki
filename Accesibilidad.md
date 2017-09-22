@@ -7,8 +7,13 @@
 - HTML5
 Web Content Accessibility Guidelines (WCAG) 2.1
 W3C Working Draft 12 September 2017
+- WCAG: Web Content Accessibility Guidelines
+    - Pautas de Accesibilidad para el Contenido Web (WCAG) 
+    - Versión 2.0 17/09/17
+- WAI: Web Accessibility Initiative
+   - ARIA: Accessible Rich Internet Applications
 
-- ARIA
+
    - Comprobando accesibilidad
    - https://try.powermapper.com
 - API audio 
