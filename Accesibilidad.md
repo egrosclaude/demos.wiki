@@ -1,0 +1,13 @@
+- Objetivos de la metodología
+- Reveal
+- Plataforma tecnológica HTML5+JS
+- Aspectos accesibilidad
+- Generación de texto
+- Insertar audio hablado
+- HTML5
+- ARIA
+- API audio 
+- Generación de audio live
+- Modificación automática de texto
+- SVG 2 text
+- Audio blog
