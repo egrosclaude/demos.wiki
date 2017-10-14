@@ -1,2 +1,3 @@
 - Herramientas didácticas transmediales
 - Accesibilidad
+- Laboratorios
